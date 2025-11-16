@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Расширенный тест «Кодировки»</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/data_big.js"></script>
+</head>
+<body onload="initTest(CONFIG_BIG)">
+  <div class="header">
+    <div class="header-title">ТУАИ · 2025</div>
+    <div class="header-nav">
+      <a href="small.html" class="">Короткий тест</a>
+      <a href="big.html" class="active">Расширенный</a>
+      <a href="#">Warming-up</a>
+      <a href="#" class="active">Encoding</a>
+    </div>
+  </div>
+  <div class="main-wrap">
+    <div class="card">
+      <div class="card-header">
+        <h1 id="test-title"></h1>
+        <div class="subtitle" id="test-subtitle"></div>
+      </div>
+      <div class="card-body">
+        <div class="progress" id="progress"></div>
+        <div class="question-title" id="question-text"></div>
+        <div class="options-grid" id="options"></div>
+        <div class="actions">
+          <button class="btn" id="btn-prev" onclick="clickPrev()">Назад</button>
+          <button class="btn primary" id="btn-next" onclick="clickNext()">Дальше</button>
+        </div>
+        <div id="result" style="margin-top:20px;"></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div>© ТУАИ *</div>
+    <div><a href="#">авторство и условия</a></div>
+  </div>
+</body>
+</html>
